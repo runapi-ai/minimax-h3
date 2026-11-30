@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.0](https://github.com/runapi-ai/minimax-h3/releases/tag/v0.2.0) - 2026-11-30
+
+### Added
+- Add MiniMax H3 text-to-image and image editing with typed image results.
+
+
 ## [v0.1.2](https://github.com/runapi-ai/minimax-h3/releases/tag/v0.1.2) - 2026-08-12
 
 ### Changed

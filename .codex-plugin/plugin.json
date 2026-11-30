@@ -1,6 +1,6 @@
 {
   "name": "minimax-h3",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "RunAPI MiniMax H3 skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
     {
