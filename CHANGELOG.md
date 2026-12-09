@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.1](https://github.com/runapi-ai/minimax-h3/releases/tag/v0.2.1) - 2026-12-09
+
+### Changed
+- Update the MiniMax H3 skill description to reflect image generation and editing alongside video generation.
+
+
 ## [v0.2.0](https://github.com/runapi-ai/minimax-h3/releases/tag/v0.2.0) - 2026-11-30
 
 ### Added
